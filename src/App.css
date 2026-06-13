@@ -1,0 +1,70 @@
+/* === ESTRUTURA BASE === */
+.container-aula {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+.titulo-principal {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+}
+
+.secao-exercicio {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-left: 4px solid #3498db;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.titulo-exercicio {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+}
+
+/* === CARD DE PRODUTO (EX 1) E CONTAINER (EX 6) === */
+.card-produto, .card-wrapper {
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.card-produto { border: 1px solid #ddd; }
+.card-wrapper { border: 2px dashed #ccc; }
+
+/* === COMPONENTES INTERNOS (BOTÕES, BADGES E TEXTO) === */
+.botao-acao {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.botao-acao:hover {
+  background: #2980b9;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
+
+.badge-aprovado { background: #2ecc71; }
+.badge-reprovado { background: #e74c3c; }
+
+.texto-vazio {
+  color: #7f8c8d;
+  font-style: italic;
+}
